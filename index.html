@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Barra Radio Cuore Di Sicilia</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: transparent;
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+    .barra-notizie {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: #ff7a00;
+      color: #ffffff;
+      overflow: hidden;
+      white-space: nowrap;
+      padding: 8px 0;
+      font-weight: bold;
+      font-size: 15px;
+    }
+    .barra-notizie span {
+      display: inline-block;
+      padding-left: 100%;
+      animation: scorri-notizie 24s linear infinite;
+    }
+    .barra-notizie span:hover {
+      animation-play-state: paused;
+    }
+    @keyframes scorri-notizie {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+  </style>
+</head>
+<body>
+  <div class="barra-notizie">
+    <span>Radio Cuore Di Sicilia è sempre con te. Buon giovedì 17 dicembre 2026 • Bienvenidos en Radio Corazon De Sicilia • Feliz jueves 17 diciembre 2026 • Buon compleanno Tiziana.</span>
+  </div>
+</body>
+</html>
